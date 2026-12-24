@@ -21,9 +21,24 @@ I am currently a master's student in Artificial Intelligence at The Hong Kong Un
 
 
 # 🔥 News
+- *2026.12*: &nbsp;Our paper on Safe-Anchored Relocation (SAR) for LLM unlearning has been accepted at ICLR 2027!
 - *2026.05*: &nbsp;Our paper, Bayesian Gated Non-Negative Contrastive Learning, has been accepted by ICML 2026. Thanks to all collaborators.
 
 # 📝 Publications 
+
+<div class='paper-box'>
+<div class='paper-box-image'>
+  <a href="images/sar.png"><img src="images/sar.png" alt="How Safe-Anchored Relocation redistributes probability to reference tokens compared with suppression alone" width="100%"></a>
+</div>
+<div class='paper-box-text' markdown="1">
+
+[Suppression or Relocation? Safe-Anchored Relocation for LLM Unlearning](https://openreview.net/forum?id=d943RAfDAV)
+
+**Peng Cui**, Xiaotian Lin, Hongcheng Gao, Luqing Wang, Yuyu Luo, Lijie Hu
+
+**ICLR 2027**
+</div>
+</div>
 
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">ICML 2026</div><img src='images/500x300.png' alt="Bayesian Gated Non-Negative Contrastive Learning" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
@@ -44,6 +59,7 @@ Bayesian Gated Non-Negative Contrastive Learning
 
 # 💻 Internships
 
+{% comment %}
 <span class='anchor' id='-projects'></span>
 
 # Projects
@@ -53,8 +69,7 @@ Bayesian Gated Non-Negative Contrastive Learning
 
 [DiffFake: Difficulty-Aware Data Selection for AI-Generated Image Detection](/files/projects/difffake/report.pdf)
 
-**Contributors:** Peng Cui
-
 Built on FerretNet, this project studies Local Pixel Dependency statistics and Mahalanobis distance for selecting difficult real/fake samples in AI-generated image detection.
 </div>
 </div>
+{% endcomment %}
