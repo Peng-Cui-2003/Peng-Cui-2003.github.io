@@ -46,7 +46,7 @@ I am currently a master's student in Artificial Intelligence at The Hong Kong Un
 </div>
 <div class='paper-box-text' markdown="1">
 
-Bayesian Gated Non-Negative Contrastive Learning
+[Bayesian Gated Non-Negative Contrastive Learning](https://arxiv.org/abs/2605.28441)
 
 **Peng Cui**\*, Jiahao Zhang\*, Lijie Hu
 
