@@ -54,7 +54,11 @@ I am currently a master's student in Artificial Intelligence at The Hong Kong Un
 </div>
 </div>
 
+# 📄 Preprint
+
+{% comment %}
 # 🎖 Honors and Awards
+{% endcomment %}
 
 # 📖 Educations
 - *2025.09 - 2026.10*, M.S., Artificial Intelligence, The Hong Kong University of Science and Technology (HKUST).
