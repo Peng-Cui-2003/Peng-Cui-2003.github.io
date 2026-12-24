@@ -40,7 +40,10 @@ I am currently a master's student in Artificial Intelligence at The Hong Kong Un
 </div>
 </div>
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ICML 2026</div><img src='images/500x300.png' alt="Bayesian Gated Non-Negative Contrastive Learning" width="100%"></div></div>
+<div class='paper-box'>
+<div class='paper-box-image'>
+  <a href="images/bayesncl.png"><img src="images/bayesncl.png" alt="BayesNCL uses Bayesian gates to reduce conflicts between positive and negative pairs that share background features" width="100%"></a>
+</div>
 <div class='paper-box-text' markdown="1">
 
 Bayesian Gated Non-Negative Contrastive Learning
