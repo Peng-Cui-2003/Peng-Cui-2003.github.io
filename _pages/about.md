@@ -21,7 +21,7 @@ I am currently a master's student in Artificial Intelligence at The Hong Kong Un
 
 
 # 🔥 News
-- *2026.12*: &nbsp;Our paper on Safe-Anchored Relocation (SAR) for LLM unlearning has been accepted at ICLR 2027!
+- *2026.12*: &nbsp;Our paper, Suppression or Relocation? Safe-Anchored Relocation for LLM Unlearning, has been accepted at ICLR 2027. Thanks to all collaborators.
 - *2026.05*: &nbsp;Our paper, Bayesian Gated Non-Negative Contrastive Learning, has been accepted by ICML 2026. Thanks to all collaborators.
 
 # 📝 Publications 
