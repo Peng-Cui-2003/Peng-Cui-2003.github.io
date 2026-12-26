@@ -56,6 +56,18 @@ I am currently a master's student in Artificial Intelligence at The Hong Kong Un
 
 # 📄 Preprint
 
+<div class='paper-box'>
+<div class='paper-box-image'>
+  <a href="images/datarsi-probebench.png"><img src="images/datarsi-probebench.png" alt="An agent probes a student model for weaknesses and uses the results to allocate a fixed budget of training examples" width="100%"></a>
+</div>
+<div class='paper-box-text' markdown="1">
+
+DataRSI-ProbeBench: Can Agents Proactively Decide What to Teach Next?
+
+<p style="text-wrap: balance"><strong>Peng Cui</strong>, Hongcheng Gao, Jingyi Tang, Xiaotian Lin, Rong Zhu, Kaishun Wu, Yuyu Luo</p>
+</div>
+</div>
+
 {% comment %}
 # 🎖 Honors and Awards
 {% endcomment %}
